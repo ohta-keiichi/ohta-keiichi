@@ -9,15 +9,16 @@
 ## 🧑‍💻 About me
 
 - 🌐 **Webづくり** — 小さなアイデアを、使えるサービスへ。
-- 🍎 **アプリづくり** — macOSの作業を快適にするツールも開発中。
+- 📱 **iPhone・Androidアプリ** — スケボーで滑ったルートを記録する「SKATE LOG」と、美術作品を見た人の感想を読める「ART LOG」を開発しています。
+- 🍎 **Macアプリ** — 「PitaMado」で、よく使うウインドウをワンクリックで並べられるようにしました。
 - 🎨 **大切にしていること** — 見やすい画面、迷わない操作、気持ちのよい使い心地。
 
 ## 🛠 Tech & tools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ohta-keiichi/ohta-keiichi/main/assets/tech-stack.svg" width="540" alt="HTML, CSS, JavaScript, PHP, MySQL, Swift, macOS, Git, GitHub" />
+  <img src="https://raw.githubusercontent.com/ohta-keiichi/ohta-keiichi/main/assets/tech-stack.svg" width="650" alt="HTML, CSS, JavaScript, PHP, MySQL, Swift, iOS・macOS, Kotlin, Android, Git, GitHub" />
 </p>
-<p align="center"><sub>HTML · CSS · JavaScript · PHP · MySQL · Swift · macOS · Git · GitHub</sub></p>
+<p align="center"><sub>HTML · CSS · JavaScript · PHP · MySQL · Swift · iOS / macOS · Kotlin · Android · Git · GitHub</sub></p>
 
 ## 🚀 Featured project
 
