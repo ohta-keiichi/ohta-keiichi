@@ -28,16 +28,6 @@
 
 **[PitaMado](https://github.com/ohta-keiichi/PitaMado)** — Macのウインドウを、ワンクリックで使いやすく整えるメニューバーアプリ。ブラウザ・Finder・ターミナルの配置を手軽に整えます。ソース公開中の個人プロジェクトです。
 
-## 🐍 Contribution Snake
-
-コツコツ積み重ねた活動を、Snakeがひとつずつたどります。
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ohta-keiichi/ohta-keiichi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ohta-keiichi/ohta-keiichi/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHubの貢献グラフをたどるSnakeアニメーション。毎日自動更新。" src="https://raw.githubusercontent.com/ohta-keiichi/ohta-keiichi/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
 <p align="center"><sub>Thanks for stopping by. Let's make something useful. ✨</sub></p>
 
-<!-- Credits: skill icons by https://github.com/tandpfun/skill-icons (MIT; assets/skill-icons-LICENSE.txt). Snake by https://github.com/Platane/snk. Original header and project SVGs. -->
+<!-- Credits: skill icons by https://github.com/tandpfun/skill-icons (MIT; assets/skill-icons-LICENSE.txt). Original header and project SVGs. -->

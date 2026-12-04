@@ -9,9 +9,9 @@ description: ohta-keiichiの改修・文書整理・公開前に案件固有の�
 AGENTS.md・README.md・docs/index.md・対象ソースと近接文書を読む。既存のREADME・docsを仕様の正本として読み、矛盾は根拠とともに報告する。
 git statusと差分、現在ブランチ、既存の作業を確認する。Git未初期化ならその状態を報告し、無断で初期化しない。
 
-## ローカル調査結果（2026-10-20）
+## リポジトリの構成
 
-GitHubプロフィール表示用READMEとassets/SVG。www・サーバー転送はない。snake.ymlは定期生成してoutputブランチへ書き込む。
+GitHubプロフィール表示用READMEとassets/SVG。www・サーバー転送はない。
 
 ## 案件固有の確認
 
@@ -24,7 +24,7 @@ UIの変更はPC/スマホ、文字切れ・画像・リンク・主要CTA・キ
 
 ## 公開・外部操作
 
-GitHubへのpushが公開プロフィールに反映される。既存snake.ymlはcontents:writeでoutputに生成物を保存するため、手動起動は公開操作として扱う。Webサイト用deploy-up.shを新設しない。
+GitHubへのpushが公開プロフィールに反映される。Webサイト用deploy-up.shを新設しない。
 文書整備では公開READMEの紹介文・SVG・Actionsを変更しない。GitHub tokenや実プロフィール情報を検査ログへ追加しない。
 公開依頼時は対象・環境・復元手段を確定し、実在する検査とドライランの出力・終了コードを確認する。対象外の変更を含めない。検証後に変更した場合は再検査する。削除同期・force push・全体再転送を自動リカバリに使わない。公開後のURL・動作・必要なヘッダーや計測は別途検証する。
 
